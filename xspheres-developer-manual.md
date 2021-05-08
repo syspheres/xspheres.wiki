@@ -13,7 +13,7 @@ xspheres is hierarchical structure, data, program, class, function in data, job,
 
 xspheres contains a folder for each category of applications :<br>
 category of applications<br>
-* games :
+* [games category](https://github.com/syspheres/xspheres/wiki/xspheres-games-developer-manual):
 
 
  
