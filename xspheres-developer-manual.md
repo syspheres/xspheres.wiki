@@ -1,9 +1,10 @@
 Welcome on developer manual
 
 xspheres is built in NTIERS architecture
-* view layer : contains program, classs, functions for user interface
-* job layer : contains program, classs, functions for 
+* view layer : contains program, classs, functions for user interface code
+* job layer : contains program, classs, functions for business code.
 * Data layer : contains data, files, any type of format xml, json, txt,
+* Controller layer : contains program, classs, functions for transverse code inter layer
  
 
 
