@@ -1,6 +1,6 @@
 Welcome on developer manual
 
-xspheres is built in NTIERS architecture
+xspheres is built in NTIERS architecture<br>
 **xspheres folder tree**
 all applications folder contains 
 * view layer : contains program, classs, functions for user interface code
