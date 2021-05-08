@@ -11,6 +11,8 @@ all applications folder contains
 All applications, classs, functions can use program, classs, function of data, job, view controller of upper folder.<br>
 xspheres is hierarchical structure, data, program, class, function in data, job, view, controller folder publish for lower folder
 
+The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
+
 xspheres contains a folder for each category of applications :<br>
 category of applications<br>
 * [games category](https://github.com/syspheres/xspheres/wiki/xspheres--games-category,-developer-manual)
