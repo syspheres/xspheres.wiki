@@ -16,8 +16,7 @@ The main xspheres folder contains access programs as well as data, job, view, sh
 
 xspheres contains a folder for each category of applications :<br>
 category of applications<br>
-* [games folder category](https://github.com/syspheres/xspheres/wiki/xspheres--games-category,-developer-manual)
-
+* [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres--games-folder,-developer-manual)
 
  
 
