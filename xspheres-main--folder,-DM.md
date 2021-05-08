@@ -4,7 +4,8 @@ Folder : /<br>
 Description : / is the main folder of xsphere web portal
 it's contains all NTIERS folders include the data, programs, classs, functions, used by each folder category and all applications
 
-Standard folders :<br>
+folders :<br>
 > [xspheres main data folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM) 
 
-
+files :<br>
+> xspheres main server.js file developer manual
