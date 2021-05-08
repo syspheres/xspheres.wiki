@@ -8,4 +8,9 @@ folders :<br>
 > [xspheres main data folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM) 
 
 files :<br>
-> xspheres main server.js file developer manual
+> server.js
+
+
+
+
+== server.js ==
