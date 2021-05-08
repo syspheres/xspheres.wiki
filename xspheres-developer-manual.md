@@ -8,8 +8,14 @@ all applications folder contains
 * view layer : contains program, classs, functions for user interface code
 * controller layer : contains program, classs, functions for transverse code inter layer
 
-All applications, classs, functions can use program, classs, function of data, job, view controller of upper folder.
-xspheres is hierarchical structure, data, program, class, function in data, job, viex, controller folder publish for lower folder
+All applications, classs, functions can use program, classs, function of data, job, view controller of upper folder.<br>
+xspheres is hierarchical structure, data, program, class, function in data, job, view, controller folder publish for lower folder
+
+xspheres contains a folder for each category of applications :<br>
+category of applications<br>
+* games :
+
+
  
 
 
