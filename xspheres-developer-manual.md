@@ -19,7 +19,8 @@ Each folder contains readme.txt file.<br>
 readme.txt files belong to developers.<br>
 To the developer to add the comments they want.<br>
 
-* The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
+#### folder :  
+  xspheres folders. 
   * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
 
 #### node_module :  
