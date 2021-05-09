@@ -9,9 +9,10 @@ all applications folder contains
 * controller layer : contains program, classs, functions for transverse code inter layer
 
 All applications, classs, functions can use program, classs, function of data, job, view controller of upper folder.<br>
-xspheres is hierarchical structure, data, program, class, function in data, job, view, controller folder publish for lower folder
+xspheres is hierarchical structure, data, program, class, function in data, job, view, controller folder publish for lower folder.<br>
 
-All applications are configurable, for configure application, 
+All applications are configurable, for configure application, they are accompanied by a properties file.<br>
+the program properties file, is named with the same name as the program file with .type properties
 
 The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
 * [xspheres main folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder,-DM)
