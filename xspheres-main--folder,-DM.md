@@ -6,7 +6,9 @@ it's contains all NTIERS folders include the data, programs, classs, functions, 
 
 folders :<br>
 > [xspheres main data folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM)<br>
-> [xspheres main view folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM)<br> 
+> [xspheres main controller folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-controller-folder-DM)<br> 
+> [xspheres main view folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM)<br>
+ 
 
 files :<br>
 > [server.js](#/server.js)<br>
