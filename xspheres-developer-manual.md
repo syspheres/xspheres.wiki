@@ -23,9 +23,12 @@ To the developer to add the comments they want.<br>
   * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
 
 * Each xspheres application use module, this npm module are load in xspheres node_module folder
+#### node_module
+  * fs : use for command file access
+  * vm : usr for ??????
 
 * Each xspheres app can use usable global data
-  * [xspheres globals variables](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
+#### globals variables 
 
 * xspheres contains a folder for each category of applications :<br>
   * category of applications<br>
