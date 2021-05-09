@@ -15,7 +15,8 @@ All applications are configurable, for configure application, they are accompani
 the program properties file, is named with the same name as the program file with .type properties
 
 The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
-* [xspheres main folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder,-DM)
+* [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main--folder,-DM)
+
 
 xspheres contains a folder for each category of applications :<br>
 category of applications<br>
