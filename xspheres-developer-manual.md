@@ -27,7 +27,7 @@ To the developer to add the comments they want.<br>
 
 * xspheres contains a folder for each category of applications :<br>
   * category of applications<br>
-    * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres--games-folder,-developer-manual)
+    * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
  
 
