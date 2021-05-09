@@ -1,4 +1,4 @@
-Welcome on main folder page for developer manual
+/ folder wiki page for developer manual
 
 Folder : /<br>
 Description : / is the main folder of xsphere web portal
