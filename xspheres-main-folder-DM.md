@@ -13,6 +13,7 @@
 
 #### server.js
 * Description : main program access, node.js program.
-* Configuration :<br>
+* Configuration :
   ###### server.properties :<br>
-    * 
+* port http
+* port https
