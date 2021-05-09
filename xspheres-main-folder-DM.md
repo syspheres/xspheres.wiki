@@ -11,7 +11,7 @@
   * [server.js](#server.js)
 
 * variables 
-  * define global variable
+  * [define global variable](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
 
 #### server.js
 * Description : main program access, node.js program.
