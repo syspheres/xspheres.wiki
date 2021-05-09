@@ -12,3 +12,7 @@
 
 
 #### server.js
+* Description : main program access, node.js program.
+* Configuration :<br>
+  * server.properties :<br>
+    * 
