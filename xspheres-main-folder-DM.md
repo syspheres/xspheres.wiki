@@ -23,3 +23,4 @@
 * variables 
   * Global variables
     * global.HomeDir : contains xspheres home folder.
+
