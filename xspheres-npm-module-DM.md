@@ -1,1 +1,0 @@
-xspheres npm modules wiki page for developer manual
