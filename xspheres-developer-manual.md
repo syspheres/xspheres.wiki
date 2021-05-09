@@ -22,6 +22,7 @@ To the developer to add the comments they want.<br>
 #### folder :  
   xspheres folders. 
   * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
+  * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
 #### node_module :  
   Each xspheres applications use module, this npm module are loaded in xspheres no_module folder
@@ -32,8 +33,7 @@ To the developer to add the comments they want.<br>
   Each xspheres application can use a global variable
   * global.HomeDir : contains the home folder of applications
 
-#### category of applications :  
-  * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
+
 
  
 
