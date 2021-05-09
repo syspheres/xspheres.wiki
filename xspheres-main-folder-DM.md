@@ -18,4 +18,5 @@
   * port https
 
 * variables 
-  * [define global variable](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
+  * Global variables
+    * global.HomeDir : contains xspheres home folder.
