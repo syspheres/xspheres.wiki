@@ -14,6 +14,11 @@ xspheres is hierarchical structure, data, program, class, function in data, job,
 All applications are configurable, for configure application, they are accompanied by a properties file.<br>
 the program properties file, is named with the same name as the program file with .type properties
 
+Each folder contains readme.txt file.<br>
+
+readme.txt files belong to developers.<br>
+To the developer to add the comments they want.<br>
+
 The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
 * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main--folder,-DM)
 
