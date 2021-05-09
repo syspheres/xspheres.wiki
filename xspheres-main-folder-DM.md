@@ -10,6 +10,8 @@
 * files
   * [server.js](#server.js)
 
+* variables 
+  * define global variable
 
 #### server.js
 * Description : main program access, node.js program.
