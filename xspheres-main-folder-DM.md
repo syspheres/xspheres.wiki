@@ -8,6 +8,7 @@
   * [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM) 
 
 * files
+  * [server.js](#server.js)
 
 
 ### server.js
