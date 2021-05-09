@@ -2,14 +2,14 @@ Welcome on main folder page for developer manual
 
 Folder : /<br>
 Description : / is the main folder of xsphere web portal
-it's contains all NTIERS folders include the data, programs, classs, functions, used by each folder category and all applications
+it's contains all NTIERS folders include the data, programs, classs, functions, used by each folder category and all applications<br>
 
 folders :<br>
-> [xspheres main data folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM)
-> [xspheres main view folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM) 
+> [xspheres main data folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM)<br>
+> [xspheres main view folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM)<br> 
 
 files :<br>
-> [server.js](#/server.js)
+> [server.js](#/server.js)<br>
 
 
 #### /server.js
