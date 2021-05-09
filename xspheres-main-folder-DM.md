@@ -15,5 +15,5 @@
 * Description : main program access, node.js program.
 * Configuration :
   ###### server.properties :<br>
-* port http
+  * port http
 * port https
