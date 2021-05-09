@@ -22,16 +22,14 @@ To the developer to add the comments they want.<br>
 * The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
   * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
 
-* Each xspheres application use module, this npm module are load in xspheres node_module folder
-#### node_module
+#### node_module : each xspheres applications use module, this npm module are loaded in xspheres no_module folder
   * fs : use for command file access
   * vm : usr for ??????
 
-* Each xspheres app can use usable global data
-#### globals variables 
+#### globals variables : each xspheres application can use a global variable
+  * global.HomeDir : contains the home folder of applications
 
-* xspheres contains a folder for each category of applications :<br>
-  * category of applications<br>
+#### category of applications : 
     * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
  
