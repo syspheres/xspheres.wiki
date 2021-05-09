@@ -19,7 +19,7 @@ it's contains all NTIERS folders include the data, programs, classs, functions, 
 #### /server.js
 * description : it's a first node.js program of xspheres<br>
 * configuration :<br>
- * server.properties
+  * server.properties
 
 
 
