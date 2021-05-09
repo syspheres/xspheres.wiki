@@ -10,12 +10,12 @@
 * files
   * [server.js](#server.js)
 
-* variables 
-  * [define global variable](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
-
 #### server.js
 * Description : main program access, node.js program.
 * Configuration :
   ###### server.properties :<br>
   * port http
   * port https
+
+* variables 
+  * [define global variable](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
