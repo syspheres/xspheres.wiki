@@ -16,4 +16,4 @@
 * Configuration :
   ###### server.properties :<br>
   * port http
-* port https
+  * port https
