@@ -19,15 +19,15 @@ Each folder contains readme.txt file.<br>
 readme.txt files belong to developers.<br>
 To the developer to add the comments they want.<br>
 
-The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
-* [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main--folder,-DM)
+* The main xspheres folder contains access programs as well as data, job, view, shared controller folder for all applications.
+  * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main--folder,-DM)
 
-Each xspheres app can use usable global data
-* [xspheres globals variables](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
+* Each xspheres app can use usable global data
+  * [xspheres globals variables](https://github.com/syspheres/xspheres/wiki/xspheres-globals-variables-DM)
 
-xspheres contains a folder for each category of applications :<br>
-category of applications<br>
-* [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres--games-folder,-developer-manual)
+* xspheres contains a folder for each category of applications :<br>
+  * category of applications<br>
+    * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres--games-folder,-developer-manual)
 
  
 
