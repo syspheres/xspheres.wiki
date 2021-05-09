@@ -1,1 +1,1 @@
-xspheres main data folder DM wiki page
+xspheres /data wiki page for developer manual
