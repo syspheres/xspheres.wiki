@@ -1,6 +1,6 @@
 Welcome on developer manual
 
-xspheres is developed with node.js 
+xspheres is developed with node.js version 14.16.1
 
 xspheres is built in NTIERS architecture<br>
 **xspheres folder tree**
