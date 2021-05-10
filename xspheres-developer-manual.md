@@ -1,5 +1,7 @@
 Welcome on developer manual
 
+xspheres is 
+
 xspheres is built in NTIERS architecture<br>
 **xspheres folder tree**
 all applications folder contains 
