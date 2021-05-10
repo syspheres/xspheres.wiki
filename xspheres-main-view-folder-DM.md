@@ -1,11 +1,9 @@
 xsphere /view folder wiki page<br>
 [return to main folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
 
-* Files :  
-
-
-#### main.js
-* Description : main program access, node.js program.
+**Files : ** 
+#### CServer.js
+* Description : program CServer class 
 * node_module :  
   * fs : for files access.  
   * vm : for ????
