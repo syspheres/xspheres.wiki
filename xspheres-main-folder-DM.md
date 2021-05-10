@@ -19,8 +19,8 @@
   ###### server.properties :  
   * port http
   * port https
-
 * variables 
   * Global variables
     * global.HomeDir : contains xspheres home folder.
+* classs 
 
