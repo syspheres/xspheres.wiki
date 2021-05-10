@@ -25,9 +25,11 @@ To the developer to add the comments they want.<br>
   * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
 #### node_module :  
-  Each xspheres applications use module, this npm module are loaded in xspheres no_module folder
+  Each xspheres applications use module, this npm module are loaded in xspheres node_module folder
+  this module ared loaded by npm install
   * fs : use for command file access
-  * vm : usr for ??????
+  * vm : use for ??????
+  * express : use for seb server xspheres
 
 #### globals variables :  
   Each xspheres application can use a global variable
