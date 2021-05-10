@@ -8,9 +8,9 @@
   * [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM) 
 
 * files
-  * [server.js](#server.js)
+  * [main.js](#main.js)
 
-#### server.js
+#### main.js
 * Description : main program access, node.js program.
 * node_module :  
   * fs : for files access.  
