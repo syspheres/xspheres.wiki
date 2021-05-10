@@ -2,10 +2,10 @@
 * Description : main folder of xspheres web portal
 
 **Subfolder**
-#### [/data](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder-DM) : Data shared for alls applications
-#### [/controller](https://github.com/syspheres/xspheres/wiki/xspheres-main-controller-folder-DM) 
-#### [/job](https://github.com/syspheres/xspheres/wiki/xspheres-main-job-folder-DM)
-#### [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder-DM) 
+#### [/data](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder) : Data shared for alls applications
+#### [/controller](https://github.com/syspheres/xspheres/wiki/xspheres-main-controller-folder) 
+#### [/job](https://github.com/syspheres/xspheres/wiki/xspheres-main-job-folder)
+#### [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder) 
 
 **Files**
 #### main.js
