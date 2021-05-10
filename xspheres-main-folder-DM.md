@@ -22,5 +22,7 @@
 * variables 
   * Global variables
     * global.HomeDir : contains xspheres home folder.
-* classs 
+* classs
+  * Use
+    * server = CServer : CServer class for xsphere web server management.
 
