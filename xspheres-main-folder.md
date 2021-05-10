@@ -1,4 +1,4 @@
-/ folder wiki page developper manual
+/ folder wiki page developper manual<br>
 return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-developer-manual)
 
 * Description : main folder of xspheres web portal
