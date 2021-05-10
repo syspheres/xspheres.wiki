@@ -20,7 +20,7 @@ readme.txt files belong to developers.<br>
 To the developer to add the comments they want.<br>
 
 #### folder :  
-  xspheres folders. 
+  xspheres category folders. 
   * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
   * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
