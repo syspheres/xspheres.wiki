@@ -23,7 +23,7 @@ To the developer to add the comments they want.<br>
 
 #### folder :  
   xspheres category folders. 
-  * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder-DM)
+  * [xspheres main folder Developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder)
   * [xspheres games folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-games-folder-developer-manual)
 
 #### node_module :  
