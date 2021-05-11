@@ -1,12 +1,10 @@
 xsphere /view folder wiki page<br>
 [return to main folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder)
 
-**Files : ** 
+**Files** :  
 #### CServer.js
 * Description : program CServer class 
-* node_module :  
-  * fs : for files access.  
-  * vm : for ????
+
 * Configuration :
   ###### server.properties :  
   * port http
@@ -15,7 +13,10 @@ xsphere /view folder wiki page<br>
   * Global variables
     * global.HomeDir : contains xspheres home folder.
 * classs
-  * Use
-    * server = CServer : CServer class for xsphere web server management.
+  ###### CServer : 
+
+
+
+
 
 
