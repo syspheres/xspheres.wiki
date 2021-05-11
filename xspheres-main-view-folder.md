@@ -10,8 +10,7 @@ xsphere /view folder wiki page<br>
   * port http
   * port https
 * variables 
-  * Global variables
-    * global.HomeDir : contains xspheres home folder.
+  ###### global.HomeDir : contains xspheres home folder.
 * classs
   ###### CServer : 
 
