@@ -6,9 +6,10 @@ xsphere /view folder wiki page<br>
 * Description : program CServer class 
 
 * Configuration :
-  ###### server.properties :  
-  * port http
-  * port https
+  ###### server.properties :<br>
+  - port http
+  - port https  
+
 * variables 
   ###### global.HomeDir : contains xspheres home folder.
 * classs
