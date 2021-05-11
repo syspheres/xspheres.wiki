@@ -7,7 +7,7 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
 #### [/data](https://github.com/syspheres/xspheres/wiki/xspheres-main-data-folder) : Data shared for alls applications
 #### [/controller](https://github.com/syspheres/xspheres/wiki/xspheres-main-controller-folder) 
 #### [/job](https://github.com/syspheres/xspheres/wiki/xspheres-main-job-folder)
-#### [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder) 
+#### [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder) : Program, class, function IHM interface
 
 **Files**
 #### main.js
