@@ -7,8 +7,8 @@ xsphere /view folder wiki page<br>
 
 * Configuration :
   ###### server.properties :<br>
-  . port http
-  . port https  
+  . port http<br>
+  . port https<br>  
 
 * variables 
   ###### global.HomeDir : contains xspheres home folder.
