@@ -15,6 +15,7 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
 * node_module :  
   * fs : for files access.  
   * vm : for ????
+  * express : for web server
 * Configuration :
   ###### server.properties :  
   * port http
