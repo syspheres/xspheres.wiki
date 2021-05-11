@@ -5,13 +5,13 @@ xsphere /view folder wiki page<br>
 #### CServer.js
 . Description : program CServer class<br>
 . Configuration :  
-  ###### server.properties :<br>
+   ###### server.properties :<br>
   . port http<br>
   . port https<br>  
 . Variables 
-  ###### global.HomeDir : contains xspheres home folder.
+   ###### global.HomeDir : contains xspheres home folder.
 . Class
-  ###### CServer : 
+   ###### CServer : 
 
 
 
