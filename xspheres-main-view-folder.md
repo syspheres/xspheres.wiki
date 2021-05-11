@@ -5,7 +5,7 @@ xsphere /view folder wiki page<br>
 #### CServer.js
 . Description : program CServer class<br>
 . Configuration :  
-   ###### server.properties :<br>
+   ###### server.properties :
   . port http<br>
   . port https<br>  
 . Variables 
