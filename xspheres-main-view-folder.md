@@ -3,12 +3,12 @@ xsphere /view folder wiki page<br>
 
 **Files** :  
 > /view/CServer.js
-> > . Description : program CServer class<br>
-> > . Configuration /view/CServer.properties :<br>
-> >   port http<br>
-> >   port https<br>  
-> > . Class 
-> >   CServer :<br> 
+> > * Description : program CServer class<br>
+> > * Configuration /view/CServer.properties :<br>
+> > * * port http<br>
+> > * * port https<br>  
+> > * Class 
+> > * * CServer :<br> 
 
 
 
