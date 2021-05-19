@@ -23,7 +23,6 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
 * variables 
   * Global variables
     * global.HomeDir : contains xspheres home folder.
-* classs
-  * Use
-    * server = CServer : CServer class for xsphere web server management.
+* implemented classs
+  * CServer : CServer class for xsphere web server management, declare in #### [/view/CServer.js](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder#CServer.js)
 
