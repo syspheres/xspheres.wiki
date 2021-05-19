@@ -10,8 +10,8 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
 #### [/view](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder) : Program, class, function IHM interface
 
 **Files**
-#### main.js
-* Description : main program access, node.js program.
+> * /main.js
+> > * Description : main program access, node.js program.
 * node_module :  
   * fs : for files access.  
   * vm : for ????
