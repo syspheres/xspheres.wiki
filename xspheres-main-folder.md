@@ -24,5 +24,5 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
   * Global variables
     * global.HomeDir : contains xspheres home folder.
 * implemented classs
-  * CServer : CServer class for xsphere web server management, declare in #### [/view/CServer.js](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder#CServer.js)
+  * CServer : CServer class for xsphere web server management, declare in [/view/CServer.js](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder#CServer.js)
 
