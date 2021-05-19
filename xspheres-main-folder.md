@@ -17,12 +17,8 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
   * vm : for ????
   * express : for web server
 * Configuration :
-  ###### server.properties :  
-  * port http
-  * port https
-* variables 
-  * Global variables
-    * global.HomeDir : contains xspheres home folder.
+* Global variables :
+  * global.HomeDir : contains xspheres home folder.
 * implemented classs
   * CServer : CServer class for xsphere web server management, declare in [/view/CServer.js](https://github.com/syspheres/xspheres/wiki/xspheres-main-view-folder#CServer.js)
 
