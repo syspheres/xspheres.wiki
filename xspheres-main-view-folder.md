@@ -8,8 +8,6 @@ xsphere /view folder wiki page<br>
    ###### /view/CServer.properties :
   . port http<br>
   . port https<br>  
-. Variables 
-   ###### global.HomeDir : contains xspheres home folder.
 . Class
    ###### CServer : 
 
