@@ -4,10 +4,10 @@ xsphere /view folder wiki page<br>
 **Files** :  
 #### /view/CServer.js
 . Description : program CServer class<br>
-###### Configuration /view/CServer.properties :
+########## Configuration /view/CServer.properties :
   . port http<br>
   . port https<br>  
-###### Class CServer : 
+########## Class CServer : 
 
 
 
