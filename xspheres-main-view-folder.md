@@ -7,8 +7,9 @@ xsphere /view folder wiki page<br>
 > > * Configuration /view/CServer.properties :<br>
 > >   * port http<br>
 > >   * port https<br>  
-> > * Class 
-> >   * CServer :<br> 
+> > * Class : CServer
+> >   * Class Variable : 
+> >   * Methodes : 
 
 
 
