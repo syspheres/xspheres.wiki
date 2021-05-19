@@ -2,13 +2,13 @@ xsphere /view folder wiki page<br>
 [return to main folder developer manual](https://github.com/syspheres/xspheres/wiki/xspheres-main-folder)
 
 **Files** :  
-    /view/CServer.js
-    . Description : program CServer class<br>
-    . Configuration /view/CServer.properties :<br>
-      port http<br>
-      port https<br>  
-    . Class 
-      CServer :<br> 
+> /view/CServer.js
+> > . Description : program CServer class<br>
+> > . Configuration /view/CServer.properties :<br>
+> > > port http<br>
+> > > port https<br>  
+> > . Class 
+> > > CServer :<br> 
 
 
 
