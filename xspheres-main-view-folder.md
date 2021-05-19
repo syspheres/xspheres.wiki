@@ -12,6 +12,7 @@ xsphere /view folder wiki page<br>
 > > * Class : CServer
 > >   * Class Variable : 
 > >   * Methodes : 
+> >     * Open : listen, and get express function
 
 
 
