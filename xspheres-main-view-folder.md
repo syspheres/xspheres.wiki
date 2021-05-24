@@ -11,6 +11,9 @@ xsphere /view folder wiki page<br>
 > >   * port https<br>  
 > > * Class : CServer
 > >   * Class Variable : 
+> >     * Express : Express module instance
+> >     * HttpPort : Http Port Number
+> >     * HttspPort : Https Port Number
 > >   * Methodes : 
 > >     * Open : listen, and get express function
 
