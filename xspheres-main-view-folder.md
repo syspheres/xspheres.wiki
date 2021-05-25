@@ -4,8 +4,10 @@ xsphere /view folder wiki page<br>
 **Files** :  
 > /view/CServer.js
 > > * Description : program CServer class<br>
-> > * Require : 
-> >   * express module
+> > * Require Module : 
+> >   * express module : for declare express server
+> >   * http module : for declare an express http server
+> >   * https module : for declare an express https server
 > > * Configuration : Files /view/CServer.properties :<br>
 > >   * port http<br>
 > >   * port https<br>  
