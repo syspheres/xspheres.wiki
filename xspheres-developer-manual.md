@@ -30,8 +30,10 @@ To the developer to add the comments they want.<br>
   Each xspheres applications use module, this npm module are loaded in xspheres node_module folder
   this module ared loaded by npm install
   * fs : use for command file access
-  * vm : use for ??????
+  * vm : use for execute javascript in virtual machine
   * express : use for seb server xspheres
+  * http : use for http express server
+  * https : use for https express server
 
 #### globals variables :  
   Each xspheres application can use a global variable
