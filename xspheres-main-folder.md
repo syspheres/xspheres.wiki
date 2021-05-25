@@ -13,9 +13,6 @@ return to [xspheres developer manual](https://github.com/syspheres/xspheres/wiki
 > /main.js
 > > * Description : main program access, node.js program.
 > > * node_module :  
-> >   * fs : for files access.  
-> >   * vm : for ????
-> >   * express : for web server
 > > * Configuration :
 > > * Global variables :
 > >   * global.HomeDir : contains xspheres home folder.
