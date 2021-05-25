@@ -6,8 +6,9 @@ xsphere /view folder wiki page<br>
 > > * Description : program CServer class<br>
 > > * Require Module : 
 > >   * express module : for declare express server
-> >   * http module : for declare an express http server
-> >   * https module : for declare an express https server
+> >   * fs module : for use a fs command
+> >   * http module : for a http methode on express server
+> >   * https module : for a https method on express server
 > > * Configuration : Files /view/CServer.properties :<br>
 > >   * port http<br>
 > >   * port https<br>  
@@ -16,6 +17,8 @@ xsphere /view folder wiki page<br>
 > >     * Express : Express module instance
 > >     * HttpPort : Http Port Number
 > >     * HttspPort : Https Port Number
+> >     * PrivateKey: Private key for https access
+> >     * Certificate: Certificate for https access
 > >   * Methodes : 
 > >     * Open : listen, and get express function
 
